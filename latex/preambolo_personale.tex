@@ -1,0 +1,22 @@
+% ============================================================
+%  Il tuo preambolo LaTeX per il testo impaginato (Ctrl+Alt+R).
+%  Tutto quello che scrivi qui vale per tutti i riquadri.
+%  Le righe che iniziano con % sono disattivate: togli il % per attivarle.
+% ============================================================
+
+% --- Carattere del testo -------------------------------------
+% Si sceglie in personale.ini, sezione [latex]:
+%   carattere = testo  -> lo stesso carattere del riquadro (default)
+%   carattere = latex  -> il classico Computer Modern
+
+% --- Interlinea (1.0 = normale, 1.1 = default) ------------------
+\linespread{1.1}
+
+% --- Pacchetti extra ------------------------------------------
+%\usepackage{siunitx}     % unità di misura: \SI{3}{\volt}
+%\usepackage{physics}     % \dv{f}{x}, \abs{x}, \norm{x}
+
+% --- I tuoi comandi -------------------------------------------
+\newcommand{\E}{\mathbb{E}}          % valore atteso: $\E[X]$
+\newcommand{\R}{\mathbb{R}}          % numeri reali
+\newcommand{\Var}{\operatorname{Var}}
