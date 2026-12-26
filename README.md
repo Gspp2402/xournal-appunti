@@ -189,3 +189,10 @@ DRAW_MODULATION,DRAW_COSINE,EVIDENZIA_TESTO,EVIDENZIA_FORMULA,COLORE_PIU
 - `applica.py` — cancellazioni e spostamenti nel PDF
 - `personale.ini` — le tue impostazioni; `latex/` — modello e preambolo LaTeX
 - `icone/` — icone dei pulsanti
+
+## Licenza
+
+Gli script, le icone e la documentazione di questo repository sono distribuiti con licenza
+GNU AGPL-3.0 (vedi `LICENSE`), Copyright (C) 2026 Gspp2402. Il fork di Xournal++ mantiene la sua
+licenza, GNU GPL versione 2 o successiva. Le icone degli evidenziatori derivano da quella di
+Xournal++ e restano sotto la licenza di Xournal++.
