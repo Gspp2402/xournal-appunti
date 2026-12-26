@@ -1,0 +1,31 @@
+% Modello Xournal++: TESTO con LaTeX inline, come in Jupyter.
+%   $ ... $   formula in linea
+%   $$ ... $$ formula centrata su una riga a sé
+%   riga vuota = nuovo paragrafo
+% Il testo va a capo da solo a 400pt (circa 14 cm). Per cambiare la larghezza
+% di un singolo blocco scrivi all'inizio, ad esempio:  \larghezza{250pt}
+\documentclass[varwidth=400pt, crop, border=2pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{scontents}
+
+\definecolor{xpp_font_color}{HTML}{%%XPP_TEXT_COLOR%%}
+\newcommand{\larghezza}[1]{\hsize=#1\linewidth=#1\relax}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{scontents}[store-env=preview]
+%%XPP_TOOL_INPUT%%
+\end{scontents}
+
+\begin{document}
+  % blocco vuoto -> errore che Xournal++ riconosce
+  \setbox0=\vbox{\getstored[1]{preview}}%
+  \ifdim\dimexpr\ht0+\dp0\relax=0pt \GenericError{}{xournalpp:blankformula}{}{}\fi
+  \color{xpp_font_color}%
+  \getstored[1]{preview}%
+\end{document}
